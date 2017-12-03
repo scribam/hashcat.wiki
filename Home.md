@@ -1,6 +1,6 @@
 See https://github.com/scribam/rpcs3/wiki for more NIDs to bruteforce.
 
-    ./hashcat --hash-type 16100 \
+    ./hashcat --hash-type 16200 \
               --attack-mode 3 \
               --keep-guessing \
               --outfile outfile.txt \
